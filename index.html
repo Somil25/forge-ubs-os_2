@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FORGE OS — UBS Growth & Demand Engine</title>
+  <meta name="description" content="Performance-led growth • Risk-controlled capital • Project-driven demand" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__title">
+      <div class="topbar__brand">FORGE OS</div>
+      <div class="topbar__subtitle">UBS Growth & Demand Engine</div>
+    </div>
+    <div class="topbar__meta">Performance-led growth • Risk-controlled capital • Project-driven demand</div>
+  </header>
+
+  <nav class="tabs" aria-label="Primary navigation">
+    <button class="tab active" data-tab="hq" aria-controls="hq" aria-selected="true">HQ Control Tower</button>
+    <button class="tab" data-tab="dealer" aria-controls="dealer" aria-selected="false">Dealer View</button>
+    <button class="tab" data-tab="modules" aria-controls="modules" aria-selected="false">Modules Marketplace</button>
+    <button class="tab" data-tab="grid" aria-controls="grid" aria-selected="false">Bharat Grid</button>
+  </nav>
+
+  <main class="wrap">
+    <section id="hq" class="screen"></section>
+    <section id="dealer" class="screen" style="display:none"></section>
+    <section id="modules" class="screen" style="display:none"></section>
+    <section id="grid" class="screen" style="display:none"></section>
+  </main>
+
+  <footer class="footer">
+    <div>Demo build: <span id="buildStamp"></span></div>
+    <div class="muted">Tip: Select a store in Dealer View, then open Modules to show eligibility + credit engine.</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
