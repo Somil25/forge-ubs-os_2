@@ -1,6 +1,6 @@
 // FORGE OS — Frontend logic (GitHub Pages)
 // IMPORTANT: Paste your Google Apps Script Web App URL below.
-const API_URL = "PASTE_YOUR_WEB_APP_URL_HERE"; // e.g., https://script.google.com/macros/s/.../exec
+const API_URL = "https://script.google.com/macros/s/AKfycbyqQb64lr9H5_3-R0rtqWD59gpu3g2MH6TBlE_ZVGTeZCT4L8APPBY_68kkFqMZBHKj/exec"; // e.g., https://script.google.com/macros/s/.../exec
 
 async function apiGet(action){
   const res = await fetch(`${API_URL}?action=${encodeURIComponent(action)}`);
